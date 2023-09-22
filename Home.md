@@ -3,8 +3,8 @@
 * Counts 1Wh LED pulses to give electricity meter feature
 * Measures time between pulses to give instantaneous power
 * Collates power over time
-  * Store power in 90s slots -> 960 slots per day
-  * Store power in 48m slots -> 30 slots per day / ~930 slots per month
+  * Store average power in 90s slots -> 960 slots per day
+  * Store average power in 48m slots -> 30 slots per day / ~930 slots per month
 <br>
 
 * BLE GATT service, encrypted
