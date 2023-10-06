@@ -5,8 +5,9 @@
 * Collates power over time
   * Store average power in 3s slots -> 30 slots per 90s
   * Store average power in 90s slots -> 30 slots per 45m
-  * Store average power in 45m slots -> 32 slots per day
+  * Store average power in 45m slots -> 32 slots per 24h
   * Store average power in 24h slots
+  * Rotate sub-24h data with "set time" function
 <br>
 
 * BLE GATT service, encrypted
