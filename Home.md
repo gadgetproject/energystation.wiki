@@ -7,7 +7,7 @@
   * Store average power in 90s slots -> 30 slots per 45m
   * Store average power in 45m slots -> 32 slots per 24h
   * Store average power in 24h slots
-  * Rotate sub-24h data with "set time" function
+  * Rotate sub-24h data with "set time" function to align with midnight
 <br>
 
 * BLE GATT service, encrypted
